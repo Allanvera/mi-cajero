@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=divice width, initial = scale = 1.8" />
+    <title>Simulador de cajero</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1 id="bienvenido">Bienvenido al cajero CCL</h1>
+
+        <div id="login">
+            <input type="password" id="pinInput" placeholder="Ingresa tu Pin" readonly />
+        <div class="keypad">
+            <button onclick="appendNumber(1)">1</button>
+            <button onclick="appendNumber(2)">2</button>
+            <button onclick="appendNumber(3)">3</button>
+            <button onclick="appendNumber(4)">4</button>
+            <button onclick="appendNumber(5)">5</button>
+            <button onclick="appendNumber(6)">6</button>
+            <button onclick="appendNumber(7)">7</button>
+            <button onclick="appendNumber(8)">8</button>
+            <button onclick="appendNumber(9)">9</button>
+            <button onclick="clearInput()">C</button>
+            <button onclick="appendNumber(0)">0</button>
+            <button onclick="verificarPin()">↵</button>   
+        </div>
+        <p id="mensajePin"></p>
+     </div>
+
+     <div id="menu" class="hidden">
+        <p>Saldo Actual: $<span id="saldo">10000</span></p>
+        <button onclick="mostrarOperacion('depositar')">Depositar</button>
+        <button onclick="mostrarOperacion('retirar')">Retirar</button>
+        <button onclick="mostrarOperacion('consultar')">Consultar Saldo</button>
+        <button onclick="salir()">Salir</button>
+
+    <div id="operacion" class="hidden">
+        <input type="number" id="monto" placeholder="Ingresar monto" />
+        <button  onclick="ejecutarOperacion()">Ejecutar</button>
+        </div>
+        <p  id="resultado"></p> 
+     </div>
+      </div>
+ 
+    </div>
+    <script src="script.js"></script>
+ 
+  </body>
+
+</html>
+
+
